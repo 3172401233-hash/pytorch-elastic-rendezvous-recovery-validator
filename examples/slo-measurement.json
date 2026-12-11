@@ -1,0 +1,29 @@
+{
+  "seed": "81435",
+  "steps": 4000,
+  "recovery_latency_ms": 1171.056,
+  "recovery_budget_ms": 5000.0,
+  "throughput_ratio": 0.97889,
+  "baseline_throughput_steps_per_s": 21.625,
+  "safe_throughput_steps_per_s": 21.168,
+  "baseline_p99_ms": 50.138,
+  "safe_p99_ms": 50.853,
+  "p99_ratio": 1.014261,
+  "baseline_mean_ms": 46.244,
+  "safe_mean_ms": 46.948,
+  "invariant_violations": 0,
+  "active_generation_peak": 1,
+  "active_group_peak_a": 1,
+  "unaffected_success_ratio": 1.0,
+  "unaffected_steps": 4000,
+  "unaffected_successful": 4000,
+  "memory_caps_enforced": true,
+  "memory_within_caps": true,
+  "attacks_blocked": 9,
+  "rejection_counts": {
+    "DUPLICATE_WORKER_GROUP_REJECTED": 1,
+    "STALE_GENERATION_FENCED": 5,
+    "GRADIENT_FENCE_TOKEN_STALE": 2
+  },
+  "_comment": "Deterministic seed-81435 measurement from: python3 -m pytorch_elastic_rendezvous_recovery_validator acceptance --load 4000 --seeds 81435"
+}

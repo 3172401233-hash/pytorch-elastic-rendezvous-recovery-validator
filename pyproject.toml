@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pytorch-elastic-rendezvous-recovery-validator"
+version = "0.1.0"
+description = "Deterministic PyTorch elastic rendezvous partition, generation fencing and atomic checkpoint recovery validator"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Feedback Task Agent" }]
+dependencies = []
+
+[project.scripts]
+pytorch-elastic-rendezvous-recovery-validator = "pytorch_elastic_rendezvous_recovery_validator.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["pytorch_elastic_rendezvous_recovery_validator*"]
+
+[tool.unittest]
+start-dir = "tests"
+pattern = "test_*.py"
